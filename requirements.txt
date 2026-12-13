@@ -1,0 +1,4 @@
+python-telegram-bot>=21,<22
+requests>=2.31
+python-dotenv>=1.0
+psycopg[binary]>=3.2
